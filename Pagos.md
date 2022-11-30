@@ -8,3 +8,7 @@
 
 * American Express 
 <img width="300" height="220" src="https://i.imgur.com/wLl48na.png">
+
+### Paypal
+<img width="300" height="220" src="https://i.imgur.com/i9R0P05.png">
+
