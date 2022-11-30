@@ -18,4 +18,7 @@ En el propio canal encontraremos los canales que traé la televisión abierta.
 Gracias a nuestros planes deportivos que podrán ser contratados se podrán encontrar una gran cantidad de deportes como el fútbol, la F1, el hockey, etc. 
 
 ### Hacer streamings
-Una de las funciones principales de nuestra aplicación será que el usuario pueda hacer transmiciones en vivo como otros canales de streaming (Twitch por ejemplo) en el que podrám 
+Una de las funciones principales de nuestra aplicación será que el usuario pueda hacer transmiciones en vivo como otros canales de streaming (Twitch por ejemplo) en el que podrán retransmitir interactuando con otros usuarios que decidan verles. 
+
+### Ver streamings 
+Podrás acceder a otro catálogo donde encontraras a gente en stream viendo canales en directo, charlando, jugando, etc. 
