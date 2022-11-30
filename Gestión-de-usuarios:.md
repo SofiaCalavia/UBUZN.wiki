@@ -1,4 +1,4 @@
-G# Gestión de usuarios:
+# Gestión de usuarios:
 
 Esta aplicación puede tener muchas derivaciones de usuario, para ello 
 queremos sentar las bases de qué requerimientos queremos que posea el 
@@ -22,11 +22,11 @@ Podrá ver los dispositivos con los que accedido a dicha cuenta, dependiendo de 
 ### Chat en directo:
 Podrás  comentar los partidos en directo ,chatear con la gente del público.
 
-###Cambiar el idioma:
+### Cambiar el idioma:
 Tendrás un emoticono en ajustes donde te aparecerá una bandera hay podrá cambiar el idioma.
 
 
-###Cambiar color del tema:
+### Cambiar color del tema:
 En ajustes tendrás la opción de cambiar el color del tema que te permitirá pasar de color claro que viene por defecto a color oscuro, también tendrás la opción de modo daltónico.
 
 
