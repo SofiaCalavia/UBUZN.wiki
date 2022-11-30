@@ -16,17 +16,17 @@ que desees , una vez creada tendrá que verificar mediante un correo que hemos e
 ### Inicio sesión
 Una vez creada la cuenta podrá acceder con el correo, nombre de usuario establecido y luego poner la contraseña, no recomendamos dejarla guardad por su seguridad.
 
-### Gestión de dispositivos: 
+### Gestión de dispositivos
 Podrá ver los dispositivos con los que accedido a dicha cuenta, dependiendo de la tarifa establecida podrá ver los dispositivos conectados en ese momento.
 
-### Chat en directo:
+### Chat en directo
 Podrás  comentar los partidos en directo ,chatear con la gente del público.
 
-### Cambiar el idioma:
+### Cambiar el idioma
 Tendrás un emoticono en ajustes donde te aparecerá una bandera hay podrá cambiar el idioma.
 
 
-### Cambiar color del tema:
+### Cambiar color del tema
 En ajustes tendrás la opción de cambiar el color del tema que te permitirá pasar de color claro que viene por defecto a color oscuro, también tendrás la opción de modo daltónico.
 
 
@@ -49,7 +49,8 @@ personales del usuario. Debe asegurarse de que la aplicación cumpla con la ley
 y de que sea accesible a todos los usuarios.
 
 
-## Moderador  gestiona los comentarios y quejas de los usuarios. Tiene en cuenta
+## Moderador  
+Gestiona los comentarios y quejas de los usuarios. Tiene en cuenta
 las sugerencias y realiza las mejoras pertinentes. Es una figura también muy
 importante, ya que la gestión de reclamaciones implica que tras un error se
 mantenga una buena relación con el cliente y que este no se sienta
