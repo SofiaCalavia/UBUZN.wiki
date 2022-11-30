@@ -1,1 +1,1 @@
-#¡Bienvenido a la wiki de UBUZN!
+# ¡Bienvenido a la wiki de UBUZN!
