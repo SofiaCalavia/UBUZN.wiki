@@ -1,6 +1,5 @@
 ### Tarjeta de crédito
 
-Se aceptan pagos de:
 * Visa
 <img width="300" height="220" src="https://i.imgur.com/6ymsD8X.png">
 
