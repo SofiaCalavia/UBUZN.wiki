@@ -8,4 +8,4 @@ Se aceptan pagos de:
 <img width="300" height="220" src="https://i.imgur.com/SeU2w9f.png">
 
 * American Express 
-<img width="300" height="220" src="https://i.imgur.com/6ymsD8X.png">
+<img width="300" height="220" src="https://i.imgur.com/wLl48na.png">
