@@ -12,6 +12,6 @@ Nuestro equipo resumirá todos los partidos de los deportes ofrecidos por la pla
 
 ### Subtítulos
 Dispondremos de un sistema de subtítulos exclusivo de nuestra plataforma en 3 idiomas:
-Castellano
-Ingles
-Alemán 
+* Castellano
+* Ingles
+* Alemán 
