@@ -1,4 +1,4 @@
-Gestión de usuarios:
+G# Gestión de usuarios:
 
 Esta aplicación puede tener muchas derivaciones de usuario, para ello 
 queremos sentar las bases de qué requerimientos queremos que posea el 
@@ -9,9 +9,33 @@ a una ayuda técnica, en el que le dirá que significará cada botón, color, me
 entre muchas opciones que contendrá este software.
 
 
+### Crear cuenta: 
+Para crear una cuenta se deberá crear un correo posteriormente y una vez creado se podrá acceder con el mismo y poner la contraseña 
+que desees , una vez creada tendrá que verificar mediante un correo que hemos enviado.
+
+### Inicio sesión:
+Una vez creada la cuenta podrá acceder con el correo, nombre de usuario establecido y luego poner la contraseña, no recomendamos dejarla guardad por su seguridad.
+
+### Gestión de dispositivos: 
+Podrá ver los dispositivos con los que accedido a dicha cuenta, dependiendo de la tarifa establecida podrá ver los dispositivos conectados en ese momento.
+
+### Chat en directo:
+Podrás  comentar los partidos en directo ,chatear con la gente del público.
+
+###Cambiar el idioma:
+Tendrás un emoticono en ajustes donde te aparecerá una bandera hay podrá cambiar el idioma.
 
 
--Administrador: el administrador tiene un papel clave para el triunfo de la gestión
+###Cambiar color del tema:
+En ajustes tendrás la opción de cambiar el color del tema que te permitirá pasar de color claro que viene por defecto a color oscuro, también tendrás la opción de modo daltónico.
+
+
+
+ # Funciones que desempeñan el administrador y moderador en nuestro protecto:
+
+
+##  Administrador:
+ el administrador tiene un papel clave para el triunfo de la gestión
 de la aplicación ya que es el encargado del mantenimiento de esta, de que la 
 página cuente un sistema de auto escalado automático para que sea capaz de 
 gestionar el volumen de visitantes de la página y de que tanto el software como 
@@ -25,7 +49,7 @@ personales del usuario. Debe asegurarse de que la aplicación cumpla con la ley
 y de que sea accesible a todos los usuarios.
 
 
--Moderador : gestiona los comentarios y quejas de los usuarios. Tiene en cuenta
+## Moderador : gestiona los comentarios y quejas de los usuarios. Tiene en cuenta
 las sugerencias y realiza las mejoras pertinentes. Es una figura también muy
 importante, ya que la gestión de reclamaciones implica que tras un error se
 mantenga una buena relación con el cliente y que este no se sienta
