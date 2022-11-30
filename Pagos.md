@@ -2,7 +2,7 @@
 
 * Visa
 
-<a href="https://www.visa.es/"><img width="300" height="220" src="https://i.imgur.com/6ymsD8X.png"></a>
+<a href="https://www.visa.es/"><img width="200" height="200" src="https://i.imgur.com/6ymsD8X.png"></a>
 
 * Mastercard
 
